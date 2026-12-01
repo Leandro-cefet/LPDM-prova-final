@@ -4,9 +4,9 @@ Aplicativo Android nativo desenvolvido para gerenciar uma lista de compras simpl
 
 ## Tecnologias Utilizadas
 - **Linguagem:** Kotlin
-- **Interface:** Jetpack Compose (Material Design 3)
+- **Interface:** Jetpack Compose
 - **Testes:** JUnit 4
-- **IDE:** Android Studio Ladybug / Meerkat *(ajuste conforme a versão exibida em Help > About)*
+- **IDE:** Android Studio 2026.2.1
 
 ## Como Executar o App
 1. Clone este repositório e abra a pasta no Android Studio.
@@ -19,5 +19,5 @@ Aplicativo Android nativo desenvolvido para gerenciar uma lista de compras simpl
 3. Verifique a barra verde na aba **Run** confirmando que os testes passaram.
 
 ## Autor
-- **Aluno:** [Seu Nome Completo]
-- **Turma:** [Sua Turma - Módulo 3º]
+- **Aluno:** Leandro
+- **Turma:** Informática 3 período
